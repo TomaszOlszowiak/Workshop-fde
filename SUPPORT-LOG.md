@@ -5,3 +5,4 @@ group's own work. The kit adds a line automatically for each starter and checkpo
 
 | When | What was supplied | Commit message |
 |---|---|---|
+| 2026-12-10 15:57 | Exercise 1 starting material | `SUPPLIED: starter ex1` |
